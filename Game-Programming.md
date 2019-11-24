@@ -1,0 +1,1 @@
+Game programming is the core activity of the game development process.
